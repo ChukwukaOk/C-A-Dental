@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental AI Assistant - Symptom Assessment & Education</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-tooth"></i>
+                </div>
+                <div class="logo-text">
+                    <h1 class="logo-main">C & A</h1>
+                    <h2 class="logo-sub">DENTAL</h2>
+                </div>
+            </div>
+            <div class="header-info">
+                <p>Professional Symptom Assessment & Educational Support</p>
+            </div>
+        </header>
+
+        <!-- Medical Disclaimer Banner -->
+        <div class="disclaimer-banner">
+            <i class="fas fa-exclamation-triangle"></i>
+            <div class="disclaimer-content">
+                <strong>Medical Disclaimer:</strong> This AI assistant is for informational purposes only and is NOT a substitute for professional dental care. Always consult with a qualified dentist for proper diagnosis and treatment.
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Mode Selection -->
+            <div class="mode-selector">
+                <button class="mode-btn active" data-mode="symptoms">
+                    <i class="fas fa-user-injured"></i>
+                    <span>Patient Symptom Assessment</span>
+                </button>
+                <button class="mode-btn" data-mode="education">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Dental Student Education</span>
+                </button>
+            </div>
+
+            <!-- Chat Interface -->
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h2 id="chat-title">Patient Symptom Assessment</h2>
+                    <p id="chat-subtitle">Describe your symptoms and get guidance until your appointment</p>
+                </div>
+
+                <!-- Chat Messages -->
+                <div class="chat-messages" id="chat-messages">
+                    <div class="message bot-message">
+                        <div class="message-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-text">
+                                <p>Hello! I'm your Dental AI Assistant. I'm here to help you understand your symptoms and provide guidance until you can see a dentist.</p>
+                                <p><strong>Please note:</strong> I cannot provide diagnoses, but I can help you understand what might be happening and when to seek immediate care.</p>
+                                <p>What symptoms are you experiencing today?</p>
+                            </div>
+                            <div class="message-timestamp">Just now</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Input -->
+                <div class="chat-input-container">
+                    <div class="input-wrapper">
+                        <textarea 
+                            id="chat-input" 
+                            placeholder="Describe your symptoms or ask your question..."
+                            rows="3"
+                        ></textarea>
+                        <button id="send-btn" class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="input-footer">
+                        <p>Press Enter to send, Shift+Enter for new line</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <h3>Quick Actions</h3>
+                <div class="action-buttons">
+                    <button class="action-btn" data-symptom="tooth pain">
+                        <i class="fas fa-tooth"></i>
+                        Tooth Pain
+                    </button>
+                    <button class="action-btn" data-symptom="bleeding gums">
+                        <i class="fas fa-tint"></i>
+                        Bleeding Gums
+                    </button>
+                    <button class="action-btn" data-symptom="swelling">
+                        <i class="fas fa-swelling"></i>
+                        Swelling
+                    </button>
+                    <button class="action-btn" data-symptom="sensitivity">
+                        <i class="fas fa-thermometer-half"></i>
+                        Sensitivity
+                    </button>
+                </div>
+            </div>
+
+            <!-- Emergency Information -->
+            <div class="emergency-info">
+                <div class="emergency-header">
+                    <i class="fas fa-ambulance"></i>
+                    <h3>Emergency Symptoms</h3>
+                </div>
+                <div class="emergency-symptoms">
+                    <div class="emergency-item">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Severe pain that doesn't respond to pain relievers</span>
+                    </div>
+                    <div class="emergency-item">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Facial swelling or difficulty breathing</span>
+                    </div>
+                    <div class="emergency-item">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Uncontrolled bleeding</span>
+                    </div>
+                    <div class="emergency-item">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Trauma to teeth or jaw</span>
+                    </div>
+                </div>
+                <div class="emergency-action">
+                    <p><strong>If you experience any of these symptoms, seek immediate medical attention!</strong></p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Dental AI Assistant. For educational and informational purposes only.</p>
+                <p>Always consult with qualified dental professionals for proper care.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Processing your request...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
